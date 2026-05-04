@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Admissions Phone Agent Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="brand"><div>AI</div><span><b>SNF Voice Intake</b><small>AI phone agent demo</small></span></div>
+      <nav>
+        <a class="active" href="#calls">Live Calls</a>
+        <a href="#agent">AI Call Script</a>
+        <a href="#intake">Intake Summary</a>
+        <a href="#dashboard">Admissions Queue</a>
+      </nav>
+      <div class="side-card">
+        <small>Designed for</small>
+        <strong>128-bed SNF</strong>
+        <p>Answers calls, qualifies referrals, captures family inquiries, and escalates urgent issues.</p>
+      </div>
+    </aside>
+
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">AI communication for nursing facilities</p>
+          <h1>AI Admissions Phone Agent</h1>
+          <p class="sub">A client-ready demo showing how an AI phone agent could answer calls, collect intake details, and add referrals/leads to your SNF admissions workflow.</p>
+        </div>
+        <div class="header-actions">
+          <button id="startHospital">Simulate hospital referral call</button>
+          <button class="secondary" id="startFamily">Simulate family inquiry</button>
+          <button class="danger" id="startUrgent">Simulate urgent resident issue</button>
+        </div>
+      </header>
+
+      <section class="metrics">
+        <article><span>Calls answered</span><b id="callCount">0</b><small>24/7 AI coverage</small></article>
+        <article><span>New referrals</span><b id="referralCount">0</b><small>Hospital/clinical</small></article>
+        <article><span>Family leads</span><b id="familyCount">0</b><small>Tours/assessments</small></article>
+        <article><span>Escalations</span><b id="urgentCount">0</b><small>Nurse/admin transfer</small></article>
+      </section>
+
+      <section class="layout">
+        <div class="panel phone" id="calls">
+          <div class="phone-top"><span></span><b>Incoming Call</b><small id="callStatus">Ready</small></div>
+          <div class="caller-card" id="callerCard">
+            <h2>No active call</h2>
+            <p>Click a simulation button to show how the AI answers and routes the call.</p>
+          </div>
+          <div class="call-actions">
+            <button id="answerCall">Answer with AI</button>
+            <button class="secondary" id="transferCall">Transfer to staff</button>
+            <button class="ghost" id="endCall">End call</button>
+          </div>
+        </div>
+
+        <div class="panel" id="agent">
+          <div class="panel-head">
+            <div><p class="eyebrow">Live transcript</p><h2>AI conversation</h2></div>
+            <span class="badge" id="intentBadge">Waiting</span>
+          </div>
+          <div id="transcript" class="transcript"></div>
+        </div>
+      </section>
+
+      <section class="layout lower">
+        <div class="panel" id="intake">
+          <div class="panel-head">
+            <div><p class="eyebrow">Structured intake</p><h2>Captured call details</h2></div>
+            <button class="ghost" id="addToQueue">Add to admissions queue</button>
+          </div>
+          <div id="intakeCard" class="intake-card empty">No intake captured yet.</div>
+        </div>
+
+        <div class="panel" id="dashboard">
+          <p class="eyebrow">Admissions queue</p>
+          <h2>Created from AI calls</h2>
+          <div id="queueList" class="queue-list"></div>
+        </div>
+      </section>
+
+      <section class="panel build-note">
+        <p class="eyebrow">Production version</p>
+        <h2>How this becomes real</h2>
+        <div class="note-grid">
+          <div><b>Phone/SMS</b><p>Twilio or similar phone provider with HIPAA-ready setup/BAA.</p></div>
+          <div><b>AI voice</b><p>Realtime voice model answers, qualifies, summarizes, and routes calls.</p></div>
+          <div><b>Dashboard</b><p>Admissions team reviews referrals, family leads, follow-ups, and escalations.</p></div>
+          <div><b>PointClickCare</b><p>Sync census/admissions data if your facility obtains PCC API/partner access.</p></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
