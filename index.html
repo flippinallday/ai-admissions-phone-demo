@@ -28,7 +28,7 @@
         <div>
           <p class="eyebrow">AI communication for nursing facilities</p>
           <h1>AI Admissions Phone Agent</h1>
-          <p class="sub">A client-ready demo showing how an AI phone agent could answer calls, collect intake details, and add referrals/leads to your SNF admissions workflow.</p>
+          <p class="sub">A client-ready demo showing how an AI phone agent could answer calls out loud, collect intake details, and add referrals/leads to your SNF admissions workflow.</p>
         </div>
         <div class="header-actions">
           <button id="startHospital">Simulate hospital referral call</button>
@@ -52,7 +52,8 @@
             <p>Click a simulation button to show how the AI answers and routes the call.</p>
           </div>
           <div class="call-actions">
-            <button id="answerCall">Answer with AI</button>
+            <button id="answerCall">Answer with AI + Voice</button>
+            <button class="secondary" id="playVoice">Replay AI voice</button>
             <button class="secondary" id="transferCall">Transfer to staff</button>
             <button class="ghost" id="endCall">End call</button>
           </div>
@@ -63,6 +64,7 @@
             <div><p class="eyebrow">Live transcript</p><h2>AI conversation</h2></div>
             <span class="badge" id="intentBadge">Waiting</span>
           </div>
+          <div class="voice-bar"><span id="voiceStatus">Voice ready</span><button class="ghost small" id="stopVoice">Stop voice</button></div>
           <div id="transcript" class="transcript"></div>
         </div>
       </section>
